@@ -1,0 +1,20 @@
+# Local configuration
+local.properties
+
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+app/.cxx/
+
+# IDE files
+.idea/
+*.iml
+
+# Packages / binaries
+*.apk
+*.aab
+
+# OS files
+.DS_Store
+Thumbs.db
